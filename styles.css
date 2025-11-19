@@ -1,0 +1,116 @@
+/* --- The "Elegant Reveal" Theme --- */
+
+/* Basic page setup with our new fonts */
+body {
+    /* Use Lato as the default font, with fallbacks */
+    font-family: 'Lato', sans-serif;
+
+    background-size: cover;
+    background-attachment: fixed; /* Keeps the image still on scroll */
+    background-color: #E6E0F8; /* A very soft off-white */
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px; /* More vertical space */
+}
+
+/* --- Header Styling --- */
+header {
+    margin-bottom: 50px; /* Give more space below the header */
+}
+
+/* Use the fancy 'Playfair Display' font for the main welcome message */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.1em;
+    font-weight: 700; /* Bolder */
+    color: #2c2c2c;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #323232;
+    margin-top: 0;
+    font-weight: 300; /* Lighter font weight */
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* --- Search Bar Styling --- */
+.search-container {
+    margin-bottom: 40px;
+}
+
+#searchInput {
+    width: 90%;
+    max-width: 500px;
+    padding: 18px 25px; /* Taller and wider padding */
+    font-size: 1.1em;
+    color: #333;
+    background-color: #fff;
+    border: 2px solid #8F37AB;
+    border-radius: 30px; /* Fully rounded ends */
+    text-align: center;
+    
+    /* Subtle shadow to lift it off the page */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+    /* Smooth transition for when the user clicks on it */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Add a subtle effect when the user clicks into the search bar */
+#searchInput:focus {
+    outline: none;
+    border-color: #af92c4; /* A subtle gold/beige color */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Results List Styling --- */
+#guestList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 600px;
+    font-size: 13px;
+}
+
+/* Each individual guest result card */
+#guestList li {
+    background-color: #fff;
+    border-left: 5px solid #8F37AB; /* Gold/beige accent border */
+    padding: 20px 25px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-size: 1.4em;
+    text-align: left; /* Align text to the left within the card */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+
+    /* The animation part! */
+    opacity: 0; /* Start invisible */
+    transform: translateY(10px); /* Start slightly lower */
+    animation: fadeIn 0.5s ease-out forwards; /* Apply the animation */
+}
+
+/* Define the fade-in animation */
+@keyframes fadeIn {
+    to {
+        opacity: 1; /* Fade to fully visible */
+        transform: translateY(0); /* Move up to its original position */
+    }
+}
+
+/* --- Styling for Guest Roles --- */
+.guest-role {
+    font-style: italic;
+    color: #555;
+    font-size: 0.8em; /* Make it a bit smaller than the name */
+    margin-left: 8px; /* Add a little space between the name and the role */
+}
